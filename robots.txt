@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://deevhasan-cmd.github.io/ayuda-clara-usa/sitemap.xml
